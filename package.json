@@ -2,8 +2,8 @@
   "name": "davischan-io-2",
   "version": "0.0.1",
   "scripts": {
-    "dev": "svelte-kit dev --port 3123",
-    "build": "svelte-kit build",
+    "dev": "node init && svelte-kit dev --port 3123",
+    "build": "node init && svelte-kit build",
     "package": "svelte-kit package",
     "preview": "svelte-kit preview",
     "prepare": "svelte-kit sync",
